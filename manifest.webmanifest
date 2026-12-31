@@ -1,0 +1,16 @@
+{
+  "name": "June's Row C",
+  "short_name": "June's Row C",
+  "description": "A short sample adventure in Perth. Your aunt June has gone, and left you something behind a lock.",
+  "lang": "en-AU",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#1d1a17",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
